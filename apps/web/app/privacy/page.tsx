@@ -1,7 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Figtree, Instrument_Serif } from "next/font/google";
-import { ArrowLeft, CalendarDays, Check, KeyRound, ShieldCheck, X } from "lucide-react";
+import {
+  ArrowLeft,
+  CalendarDays,
+  Check,
+  KeyRound,
+  ShieldCheck,
+  X,
+} from "lucide-react";
 import Footer from "../../components/footer";
 import styles from "./privacy.module.css";
 
@@ -238,10 +245,10 @@ export default function PrivacyPage() {
                 Calendar.
               </li>
               <li>
-                <strong>Deleting your data.</strong> Choose{" "}
-                <em>Disconnect</em> in MyBuddy’s Calendar view. The app asks
-                Google to revoke the token and deletes it from Windows
-                Credential Manager straight away.
+                <strong>Deleting your data.</strong> Choose <em>Disconnect</em>{" "}
+                in MyBuddy’s Calendar view. The app asks Google to revoke the
+                token and deletes it from Windows Credential Manager straight
+                away.
               </li>
               <li>
                 <strong>If you uninstall instead.</strong> Disconnect first. If
@@ -312,7 +319,11 @@ export default function PrivacyPage() {
             <h2>Changes and questions</h2>
             <p>
               If this policy changes, the date at the top of this page changes
-              too. Questions or concerns? Open an issue on{" "}
+              too. Questions or concerns? Email{" "}
+              <a href="mailto:vedchavare10@gmail.com">
+                vedchavare10@gmail.com
+              </a>{" "}
+              or open an issue on{" "}
               <a href={ISSUES_URL} target="_blank" rel="noreferrer">
                 GitHub
               </a>
